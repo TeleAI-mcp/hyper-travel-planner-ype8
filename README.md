@@ -1,2 +1,3 @@
-# hyper-travel-planner-ype8
-A travel planning application for modern development workflows
+# Hyper Travel Planner Ype8
+
+A travel planning application for modern development workflows.
